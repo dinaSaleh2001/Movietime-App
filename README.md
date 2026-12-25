@@ -1,16 +1,56 @@
-# movies
+# 🎬 MovieTime
 
-A new Flutter project.
+> A Flutter app for browsing trending movies, TV shows and people, using the TMDB API.
 
-## Getting Started
+## ✨ Features
 
-This project is a starting point for a Flutter application.
+* 🔥 **Trending:** movies and TV shows trending this week.
+* 🔍 **Search:** find movies by name.
+* 📄 **Details:** poster, overview, release date, rating and number of votes.
+* ⭐ **Trending people:** famous people and the work they are known for.
+* ❤️ **Favorites:** add and remove favorites while the app is open.
+* 🌗 **Light and dark mode:** the chosen theme is saved on the device.
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Tech Stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+* Flutter and Dart
+* Provider for state management
+* `http` with the [TMDB API](https://developer.themoviedb.org/docs)
+* `shared_preferences` for saving the theme
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📁 Project Structure
+
+```
+lib/
+├── model/       # person model
+├── pages/       # app screens
+├── services/    # TMDB API calls
+└── main.dart    # app entry point and theme provider
+```
+
+## 🚀 Getting Started
+
+You need the [Flutter SDK](https://docs.flutter.dev/get-started/install) (Dart 3).
+
+```bash
+git clone https://github.com/dinaSaleh2001/Movietime-App.git
+cd Movietime-App
+flutter pub get
+flutter run
+```
+
+To use your own TMDB key, change `apiKey` in `lib/services/tmdb_api.dart`.
+
+## 🔭 Next Steps
+
+* Save favorites on the device.
+* Move the API key out of the source code.
+
+> This product uses the TMDB API but is not endorsed or certified by TMDB.
+
+## 👩‍💻 Developer
+
+**Dina Saleh**
+
+* GitHub: [dinaSaleh2001](https://github.com/dinaSaleh2001)
+* LinkedIn: [Dina Saleh](https://www.linkedin.com/in/dina-saleh-a815b8249/)
