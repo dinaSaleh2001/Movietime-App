@@ -30,21 +30,29 @@ lib/
 
 ## 🚀 Getting Started
 
-You need the [Flutter SDK](https://docs.flutter.dev/get-started/install) (Dart 3).
+You need the [Flutter SDK](https://docs.flutter.dev/get-started/install) (Dart 3) and a free API key from [TMDB](https://www.themoviedb.org/settings/api).
+
+1. Clone the project and install the packages:
 
 ```bash
 git clone https://github.com/dinaSaleh2001/Movietime-App.git
 cd Movietime-App
 flutter pub get
-flutter run
 ```
 
-To use your own TMDB key, change `apiKey` in `lib/services/tmdb_api.dart`.
+2. Copy `env.example.json` to `env.json` and put your key in it. Git ignores `env.json`, so the key stays on your machine.
+
+3. Run the app with the key:
+
+```bash
+flutter run --dart-define-from-file=env.json
+```
+
+Use the same option with `flutter build`.
 
 ## 🔭 Next Steps
 
 * Save favorites on the device.
-* Move the API key out of the source code.
 
 > This product uses the TMDB API but is not endorsed or certified by TMDB.
 

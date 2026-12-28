@@ -2,8 +2,11 @@ import 'dart:convert';
 import 'package:http/http.dart' as http;
 import 'package:movies/model/person_model.dart';
 
+/// Passed at build time, see "Getting Started" in the README.
+const String tmdbApiKey = String.fromEnvironment('TMDB_API_KEY');
+
 class TMDbApi {
-  static const String apiKey = '7498df51a2f5c06927536a5aa88482bd';
+  static const String apiKey = tmdbApiKey;
   static const String baseUrl = 'https://api.themoviedb.org/3';
 
   static Future<List<dynamic>> getTrending() async {
@@ -36,7 +39,7 @@ class TMDbApi {
 
 
 class ApiService {
-  final String apiKey = '7498df51a2f5c06927536a5aa88482bd';
+  final String apiKey = tmdbApiKey;
   final String baseUrl = 'https://api.themoviedb.org/3';
 
   Future<PersonResponse> fetchTrendingPeople() async {
